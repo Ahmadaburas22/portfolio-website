@@ -1,8 +1,11 @@
 const roles = [
   "Junior Software Engineer",
   "Python Developer",
-  "Machine Learning Enthusiast",
-  "Backend Developer"
+  "Data Analyst",
+  "Backend Developer",
+  "IT & Networking Enthusiast",
+  "Cloud & Linux Enthusiast",
+  "Machine Learning Enthusiast"
 ];
 
 let roleIndex = 0;
