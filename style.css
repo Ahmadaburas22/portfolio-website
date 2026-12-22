@@ -172,3 +172,56 @@ h1 {
   transform: translateY(-8px);
   border-color: #d4a44f;
 }
+
+/* Professional Experience Section */
+
+.experience-section .projects {
+  grid-template-columns: 1fr;
+}
+
+.experience-section .experience-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  width: 100%;
+}
+
+.experience-logo {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.experience-content {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.experience-content h4 {
+  color: #d4a44f;
+  margin-bottom: 15px;
+}
+
+.experience-content ul {
+  padding-left: 20px;
+  margin-top: 15px;
+  color: #d1d5db;
+}
+
+.experience-content li {
+  margin-bottom: 8px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .experience-section .experience-card {
+    flex-direction: column;
+    align-items: center;
+  }
+}
