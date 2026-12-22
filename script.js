@@ -1,11 +1,15 @@
 const roles = [
   "Junior Software Engineer",
   "Python Developer",
-  "Data Analyst",
-  "Backend Developer",
-  "IT & Networking Enthusiast",
-  "Cloud & Linux Enthusiast",
-  "Machine Learning Enthusiast"
+  "Data Analyst, BI & Data Engineering",
+  "AI Applications & Automation",
+  "Machine Learning Enthusiast",
+  "Quality Assurance - QA",
+  "Software QA & Test Automation",
+  "IT, Networking, Cloud & Infrastructure",
+  "NOC Operator & Data Center Technician",
+  "Technical Integration & Solutions",
+  "Healthcare IT & Digital Health"
 ];
 
 let roleIndex = 0;
